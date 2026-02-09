@@ -1,0 +1,16 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../assets/images/food.jpg");
+  height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
